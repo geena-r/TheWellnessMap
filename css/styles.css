@@ -1,0 +1,20 @@
+/*
+Group 4
+Date: 11/08/2025
+File Name: styles.css
+*/
+
+/*Reset*/
+body, header, nav, main, img, footer{
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/*Base Page Design*/
+body {
+  background-color: #ccc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: colomn;
+}
