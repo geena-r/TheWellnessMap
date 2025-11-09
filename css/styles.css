@@ -13,15 +13,10 @@ body, header, nav, main, img, footer{
 
 /*Base Page Design*/
 body {
-  background-color: #ccc;
+  background-color: white;
   min-height: 100vh;
   display: flex;
-  flex-direction: colomn;
-}
-
-img{
-  max-width: 100%;
-  display: block;
+  flex-direction: column;
 }
 
 /* Fonts */
@@ -37,6 +32,10 @@ img{
 /* Header & Nav Styling */
 
 header {
+  display: flex;
+  jsutify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
   top: 0;
   background-color: #002d73;
   color: white;
@@ -48,15 +47,11 @@ header img {
   margin: 0 auto;
 }
 
-nav {
-  padding: 1%;
-  margin-bottom: 1%;
-}
-
 nav ul {
   list-style: none;
   display: flex;
   gap: 20px;
+  margin: 0;
   text-align: center;
 }
   
@@ -65,21 +60,18 @@ nav li {
   font-family: "Rubik Mono One", sans-serif;
   border-top: 1px solid #002d73;
 }
-
-nav li:first-child {
-  border-top: none;
-}
   
-nav li a {
-  display: block;
-  color: #ffffff;
-  padding: 0.5em 1em;
+nav a {
   text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
 }
 
-a:hover {
+nav a:hover {
   color: #ffc547;
 }
+
+/* Main Content*/
 
 main {
   background-color: #fff;
@@ -113,4 +105,5 @@ footer p a {
   text-decoration: none;
 }
   
+
 
