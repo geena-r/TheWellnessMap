@@ -39,9 +39,12 @@ img{
 header {
   top: 0;
   background-color: #002d73;
+  color: white;
 }
 
 header img {
+  width: 190px;                
+  height: auto;
   margin: 0 auto;
 }
 
@@ -51,7 +54,9 @@ nav {
 }
 
 nav ul {
-  list-style-type: none;
+  list-style: none;
+  display: flex;
+  gap: 20px;
   text-align: center;
 }
   
@@ -76,14 +81,21 @@ a:hover {
   color: #ffc547;
 }
 
+main {
+  background-color: #fff;
+  padding: 3%;
+  font-size: 1.15em;
+  font-family: Georgia, sans-serif;
+}
+
 /* FOOTER */
 
 footer {
-  background-color: grey;
+  background-color:#002d73;
   margin-top: 1em;
   width: 100%;
   padding: 1em 0;
-  color: white;
+  color: #ffffff;
   position: relative;
   bottom: 0;
   left: 0;
@@ -97,7 +109,8 @@ footer p {
 }
   
 footer p a {
-  color: #fff;
+  color: #ffffff;
   text-decoration: none;
 }
   
+
