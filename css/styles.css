@@ -107,6 +107,19 @@ nav a:hover {
   max-height: 500px; 
 }
 
+#greeting {
+  width: 100%;
+  overflow: hiddden;
+}
+
+#greeting img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover; 
+  max-height: 500px; 
+}
+
 main {
   background-color: #fff;
   padding: 3%;
@@ -139,6 +152,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
