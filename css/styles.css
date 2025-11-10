@@ -103,8 +103,8 @@ nav a:hover {
   width: 100%;
   height: auto;
   display: block;
-  object-fit: cover; /* keeps proportions while filling the banner */
-  max-height: 500px; /* controls banner height — adjust if needed */
+  object-fit: cover; 
+  max-height: 500px; 
 }
 
 main {
@@ -139,5 +139,6 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
