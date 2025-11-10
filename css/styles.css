@@ -4,6 +4,12 @@ Date: 11/08/2025
 File Name: styles.css
 */
 
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
 /*Reset*/
 body, header, nav, main, img, footer{
   margin: 0;
@@ -32,22 +38,31 @@ body {
 /* Header & Nav Styling */
 
 header {
+  width: 100%;
   display: flex;
-  jsutify-content: space-between;
+  justify-content: space-between;
   align-items: center;
-  padding: 15px 40px;
-  top: 0;
+  padding: 15px 20px; 
+  box-sizing: border-box;
   background-color: #002d73;
   color: white;
+  overflow-x: hidden;
 }
 
 header img {
   width: 190px;                
   height: auto;
   margin: 0 auto;
+  display: block;
+}
+
+nav{
+  justify-content: left;
 }
 
 nav ul {
+  flex-wrap: wrap;
+  justify-content: flex-end;
   list-style: none;
   display: flex;
   gap: 20px;
@@ -56,7 +71,7 @@ nav ul {
 }
   
 nav li {
-  font-size: 1.5em;
+  font-size: 1.2em;
   font-family: "Rubik Mono One", sans-serif;
   border-top: 1px solid #002d73;
 }
@@ -72,6 +87,25 @@ nav a:hover {
 }
 
 /* Main Content*/
+
+#container {
+  width: 100%;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+
+#students {
+  width: 100%;
+  overflow: hidden;
+}
+
+#students img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover; /* keeps proportions while filling the banner */
+  max-height: 500px; /* controls banner height — adjust if needed */
+}
 
 main {
   background-color: #fff;
