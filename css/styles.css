@@ -87,6 +87,12 @@ nav a:hover {
 }
 
 /* Main Content*/
+main {
+  background-color: #fff;
+  padding: 3%;
+  font-size: 1.15em;
+  font-family: Georgia, sans-serif;
+}
 
 #container {
   width: 100%;
@@ -120,12 +126,7 @@ nav a:hover {
   max-height: 500px; 
 }
 
-main {
-  background-color: #fff;
-  padding: 3%;
-  font-size: 1.15em;
-  font-family: Georgia, sans-serif;
-}
+
 
 /* FOOTER */
 
@@ -152,6 +153,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
