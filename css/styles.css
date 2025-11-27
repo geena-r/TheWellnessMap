@@ -132,6 +132,7 @@ main {
   display: flex;
   gap: 0.5rem;            
   align-items: flex-start;
+  margin-bottom: 3rem;
 }
 
 #section-left {
@@ -154,6 +155,10 @@ main {
   border-radius: 8px;    
 }
 
+#statistics {
+  align-items: center;
+  background-color:#D4D4D4;
+}
 
 /* FOOTER */
 
@@ -180,6 +185,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
