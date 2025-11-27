@@ -100,6 +100,7 @@ main {
   overflow-x: hidden;
 }
 
+/* Index Page */
 #students {
   width: 100%;
   overflow: hidden;
@@ -126,6 +127,32 @@ main {
   max-height: 500px; 
 }
 
+/* About Us Page*/
+#purpose {
+  display: flex;
+  gap: 0.5rem;            
+  align-items: flex-start;
+}
+
+#section-left {
+  flex: 3;            
+}
+
+#section-middle {
+  flex: 1;        
+}
+
+#section-right {
+  flex: 2;            
+}
+
+#section-left img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;     
+  border-radius: 8px;    
+}
 
 
 /* FOOTER */
@@ -153,6 +180,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
