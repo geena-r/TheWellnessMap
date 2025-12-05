@@ -127,6 +127,21 @@ main {
 }
 
 /* About Us Page*/
+
+/*Articles*/
+.card-list .card-item .card-link {
+  width: 400px;
+  display: block;
+  background:#fff;
+  padding: 2rem;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+
+
+
+/*Goals, Mission, etc*/
 #purpose {
   display: flex;
   gap: 0.5rem;            
@@ -184,6 +199,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
