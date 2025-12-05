@@ -304,6 +304,210 @@ main {
   text-align: center;
 }
 
+/*Resource Page*/
+#insurance-info {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    line-height: 1.7;
+}
+
+/* Heading style */
+#insurance-info h2, 
+#insurance-info h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Price Cards */
+.price-section {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.price-card {
+    background: #eef3ff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 260px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+/* Info Highlight Box */
+.info-box,
+.contact-box {
+    background: #f8f8ff;
+    padding: 20px;
+    border-left: 5px solid #4b74ff;
+    border-radius: 6px;
+    margin: 20px 0;
+}
+
+/* Checkmark List */
+.checked-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.checked-list li {
+    padding-left: 30px;
+    margin: 10px 0;
+    background-image: url('https://cdn-icons-png.flaticon.com/512/190/190411.png');
+    background-size: 18px;
+    background-repeat: no-repeat;
+    background-position: 0 4px;
+}
+
+/* Grid List */
+.grid-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    padding: 10px 0;
+}
+
+.grid-list span {
+    background: #eaf0ff;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* Contact Box */
+.contact-box {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.contact-box a {
+    font-weight: bold;
+}
+
+/*Insurance Price Table*/
+#pricing-table {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#pricing-table h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Toggle Switch */
+.toggle-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.switch {
+    position: relative;
+    width: 50px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    background: #ccc;
+    border-radius: 24px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: .3s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+input:checked + .slider {
+    background: #4b74ff;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* Pricing Table */
+.pricing {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: .3s;
+}
+
+.pricing thead {
+    background: #4b74ff;
+    color: #fff;
+}
+
+.pricing th,
+.pricing td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #e6e6e6;
+    transition: .25s;
+}
+
+.pricing tbody tr:nth-child(even) {
+    background: #f6f8ff;
+}
+
+.pricing tbody tr:hover {
+    background: #e4ecff;
+    transform: scale(1.01);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    cursor: pointer;
+}
+
+.pricing:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.pricing-note {
+    text-align: center;
+    margin-top: 12px;
+    font-size: .9rem;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .pricing th, .pricing td {
+        padding: 12px;
+        font-size: .9rem;
+    }
+}
+
 
 /* FOOTER */
 
@@ -330,6 +534,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
