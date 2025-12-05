@@ -129,6 +129,10 @@ main {
 /* About Us Page*/
 
 /*Articles*/
+.card-list .card-item {
+  list-style: none; 
+}
+
 .card-list .card-item .card-link {
   width: 400px;
   display: block;
@@ -138,8 +142,21 @@ main {
   text-decoration: none;
 }
 
+.card-list .card-link .card-image {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radis: 10px;
+}
 
-
+.card-list .card-link {
+  color: #002d73;
+  padding: 8px 16px;
+  font-size: 0.5rem;
+  font-weight: 500;
+  margin: 16px 0 18px;
+  background: #DDE4FF;
+}
 
 /*Goals, Mission, etc*/
 #purpose {
@@ -199,6 +216,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
