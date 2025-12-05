@@ -5,6 +5,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta charset="utf-8">
 	<link rel="stylesheet" href="css/styles.css">
+	<script src="script.js"></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
@@ -50,7 +51,38 @@
         </div>
 
     </div>
+			
+	<section id="pricing-table">
+    <h2>Insurance Pricing</h2>
+    <div class="toggle-wrapper">
+        <span>Annual</span>
+        <label class="switch">
+            <input type="checkbox" id="priceToggle">
+            <span class="slider"></span>
+        </label>
+        <span>Semester</span>
+    </div>
 
+    <table class="pricing" id="pricingData">
+        <thead>
+            <tr>
+                <th>Plan Type</th>
+                <th>Domestic</th>
+                <th>International</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Cost</strong></td>
+                <td id="domesticPrice">$3,710</td>
+                <td id="intlPrice">$2,189</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="pricing-note">Toggle to view semester or annual pricing.</p>
+	</section>
+			
     
     <div class="info-box">
         <p>Pace University partners with <strong>Academic HealthPlans (AHP)</strong> to provide coverage from 
