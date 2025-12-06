@@ -499,13 +499,86 @@ main {
 }
 
 .care-list {
-    list-style: disc; /* standard bullet points */
+    list-style: disc; 
     padding-left: 40px;
-    color: #000; /* black text */
+    color: #000; 
     line-height: 1.6;
     font-size: 1rem;
     margin: 0 auto;
     max-width: 700px;
+}
+
+/* Nyc Care Campus Facilities */
+#nyc-care {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+#nyc-care h1 {
+  color: #002d73;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+#nyc-care h5 {
+  color: #002d73;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px; 
+}
+
+.care-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+  color: #000;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.care-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 60px;
+  background: linear-gradient(90deg, #002d73, #3381ff, #ffc547);
+  border-radius: 5px 5px 0 0;
+}
+
+.care-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+}
+
+.care-card h3 {
+  color: #002d73;
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.care-card p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.care-card ul {
+  margin-top: 12px;
+  padding-left: 20px;
+}
+
+.care-card ul li {
+  margin-bottom: 6px;
 }
 
 
@@ -534,6 +607,7 @@ footer p a {
   text-decoration: none;
 }
   
+
 
 
 
