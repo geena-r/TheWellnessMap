@@ -15,15 +15,22 @@
 	
 <div id="container">
 	<header>
-		<a href="index.html"><img src="images/wellness-map-text-logo.png" alt="The Wellness Map logo"></a>
-	<nav>
-		<ul>
-			<li> <a href="index.html">Home</a> </li>
-			<li> <a href="about.html">About Us</a> </li>
-			<li> <a href="resources.html">Resources</a> </li>
-			<li> <a href="contact.html">Contact Us</a> </li>
-		</ul>
-	</nav>
+		<div class="header-container">
+			<a href="index.html" class="logo">
+				<img src="images/wellness-map-text-logo.png" alt="The Wellness Map logo">
+			</a>
+	
+			<button id="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+		</div>
+	
+		<nav id="nav-menu">
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About Us</a></li>
+				<li><a href="resources.html">Resources</a></li>
+				<li><a href="contact.html">Contact Us</a></li>
+			</ul>
+		</nav>
 	</header>
 	
 	<div id="insurance">
@@ -154,7 +161,21 @@
     </div>
 </section>
 
-		<section class="campus-care">
+		<section id="care-locations">
+	    <h1>Places to Receive Care Around Your Home Campus</h1>
+	    <h5>Each specified location can perform the following services, unless otherwise noted:</h5>
+	
+	    	<ul class="care-list">
+	        <li>Health screenings</li>
+	        <li>Lab testing</li>
+	        <li>See a provider</li>
+	        <li>Send prescriptions to your desired pharmacy based on insurance</li>
+	        <li>Immunizations</li>
+	    	</ul>
+		</section>
+		
+
+	<section class="campus-care">
     <h1>New York City Campus & Nearby Care Facilities</h1>
 
     <!-- Manhattan (New York City Campus) -->
@@ -781,5 +802,6 @@
 		<p><a href="mailto:thewelleness@map.net">thewellness@map.net</a></p>
 	</footer>
 </div>
+<script src="js/script.js"></script>
 </body>
 </html>
