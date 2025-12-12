@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html  lang="en">
 <head>
 	<title>The Wellness Map</title>
@@ -15,15 +15,22 @@
 
 <div id="container">
 	<header>
-		<a href="index.html"><img src="images/wellness-map-text-logo.png" alt="The Wellness Map logo"></a>
-		<nav>
-		<ul>
-			<li> <a href="index.html">Home</a> </li>
-			<li> <a href="about.html">About Us</a> </li>
-			<li> <a href="resources.html">Resources</a> </li>
-			<li> <a href="contact.html">Contact Us</a> </li>
-		</ul>
-	</nav>
+		<div class="header-container">
+			<a href="index.html" class="logo">
+				<img src="images/wellness-map-text-logo.png" alt="The Wellness Map logo">
+			</a>
+	
+			<button id="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+		</div>
+	
+		<nav id="nav-menu">
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="about.html">About Us</a></li>
+				<li><a href="resources.html">Resources</a></li>
+				<li><a href="contact.html">Contact Us</a></li>
+			</ul>
+		</nav>
 	</header>
 	
 	<div id="greeting">
@@ -125,5 +132,6 @@
 </div>
 
 	
+<script src="js/script.js"></script>
 </body>
 </html>
