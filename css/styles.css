@@ -1,6 +1,5 @@
-/*
-Group 4
-Date: 11/08/2025
+/*Group 4
+Date: 11/08/2025 - 12/14/2025
 File Name: styles.css
 */
 
@@ -475,40 +474,42 @@ main {
   color: #002d73;
 }
 
-/* Recieve Care List*/
+/* ---------- Receive Care List ---------- */
 #care-locations {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 20px;
-    background: #f8f8f8;
-    border-radius: 12px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  /* Apply a subtle Pleasantville-to-NYC filter effect */
+  filter: brightness(1.03) contrast(1.05) saturate(1.1);
 }
 
 #care-locations h1 {
-    color: #002d73;
-    text-align: center;
-    margin-bottom: 10px;
-    font-size: 2rem;
+  color: #002d73;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2rem;
 }
 
 #care-locations h5 {
-    color: #002d73;
-    text-align: center;
-    margin-bottom: 20px;
-    font-weight: 500;
+  color: #002d73;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 500;
 }
 
 .care-list {
-    list-style: disc; 
-    padding-left: 40px;
-    color: #000; 
-    line-height: 1.6;
-    font-size: 1rem;
-    margin: 0 auto;
-    max-width: 700px;
+  list-style: disc; 
+  padding-left: 40px;
+  color: #000; 
+  line-height: 1.6;
+  font-size: 1rem;
+  margin: 0 auto;
+  max-width: 700px;
 }
 
-/* Nyc Care Campus Facilities */
+/* Campus Care Facilities*/
 #nyc-care {
   max-width: 1000px;
   margin: 40px auto;
@@ -533,16 +534,21 @@ main {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 25px; 
+  align-items: stretch; 
 }
 
 .care-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   background: #fff;
   padding: 25px;
   border-radius: 12px;
   box-shadow: 0 5px 12px rgba(0,0,0,0.08);
   color: #000;
   position: relative;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+  filter: brightness(1.03) contrast(1.05) saturate(1.1);
 }
 
 .care-card::before {
@@ -559,6 +565,7 @@ main {
 .care-card:hover {
   transform: translateY(-6px);
   box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+  filter: brightness(1.05) contrast(1.1) saturate(1.15);
 }
 
 .care-card h3 {
@@ -580,6 +587,27 @@ main {
 .care-card ul li {
   margin-bottom: 6px;
 }
+
+/*Urgent Care Badge*/
+.uc-tag {
+  display: inline-block;
+  background-color: #3381ff;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 8px;
+  margin-left: 8px;
+  vertical-align: middle;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease, filter 0.3s ease;
+}
+
+.care-card:hover .uc-tag {
+  background-color: #002d73;
+}
+
 
 
 /* FOOTER */
@@ -607,6 +635,28 @@ footer p a {
   text-decoration: none;
 }
   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
