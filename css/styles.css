@@ -3,6 +3,7 @@ Date: 11/08/2025 - 12/11/2025
 File Name: styles.css
 */
 
+
 html, body {
   margin: 0;
   padding: 0;
@@ -73,6 +74,12 @@ header img {
   padding: 0;
 }
 
+#nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
 nav li {
   font-size: 1.2em;
   font-family: "Rubik Mono One", sans-serif;
@@ -94,6 +101,7 @@ main {
   padding: 3%;
   font-size: 1.15em;
   font-family: Georgia, sans-serif;
+  margin-bottom: 100px;
 }
 
 #container {
@@ -296,6 +304,11 @@ main {
   margin-top: 20px;
   flex-wrap: wrap; 
 }
+
+.map-container {
+  padding-bottom: 50px;
+}
+
 
 #maps .map {
   width: 45%;   
@@ -783,6 +796,7 @@ footer {
   position: relative;
   bottom: 0;
   left: 0;
+  clear: both;
 }
 
 footer p {
